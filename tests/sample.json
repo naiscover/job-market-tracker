@@ -1,0 +1,14 @@
+[
+ {"id": 1001, "url": "https://example.com/1001", "title": "Junior Backend Developer (Python)", "company_name": "Maple Data",
+  "category": "Software Development", "tags": ["python", "aws", "sql"], "publication_date": "2026-12-01T10:00:00",
+  "candidate_required_location": "Canada", "salary": "$70k - $85k",
+  "description": "<p>Build APIs in Python with PostgreSQL. Deploy on AWS with Docker.</p>"},
+ {"id": 1002, "url": "https://example.com/1002", "title": "Full Stack Engineer", "company_name": "Northwind",
+  "category": "Software Development", "tags": ["react", "typescript"], "publication_date": "2026-12-08T09:00:00",
+  "candidate_required_location": "USA, Canada", "salary": "$110,000 - $130,000 USD",
+  "description": "<p>React and TypeScript front end, Node.js back end, SQL databases, Git.</p>"},
+ {"id": 1003, "url": "https://example.com/1003", "title": "Java Developer", "company_name": "Maple Data",
+  "category": "Software Development", "tags": ["java"], "publication_date": "2026-12-09T12:00:00",
+  "candidate_required_location": "Worldwide", "salary": "",
+  "description": "<p>Spring Boot services in Java. Some JavaScript. Kubernetes and AWS a plus.</p>"}
+]
