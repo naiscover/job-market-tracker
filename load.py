@@ -7,6 +7,7 @@ import re
 import sys
 
 import psycopg
+from dotenv import load_dotenv
 
 RAW_DIR = pathlib.Path(__file__).parent / "raw"
 
@@ -93,4 +94,5 @@ def main(paths):
 
 
 if __name__ == "__main__":
+    load_dotenv(pathlib.Path(__file__).parent / ".env")
     main([pathlib.Path(p) for p in sys.argv[1:]] or sorted(RAW_DIR.glob("*.json")))
